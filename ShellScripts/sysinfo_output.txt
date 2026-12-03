@@ -1,0 +1,23 @@
+================================
+       SYSTEM INFORMATION
+================================
+Name: Pratishtha Lall
+Roll Number: 2601410012
+Date: Thu Dec  3 06:39:20 UTC 2026
+================================
+ 
+----- CPU INFORMATION -----
+CPU Model:
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+CPU Cores:
+Core(s) per socket:                      9
+ 
+----- RAM INFORMATION -----
+Total RAM: 7.5Gi
+Used RAM: 550Mi
+ 
+----- TOP 3 CPU PROCESSES -----
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        1218  0.0  0.1 1792044 15416 ?       Ssl  06:36   0:00 /usr/libexec/wsl-pro-service
+root         105  0.0  0.1  34916 12192 ?        Ss   05:34   0:01 /usr/lib/systemd/systemd-udevd
+root           1  0.0  0.2  24524 15676 ?        Ss   05:34   0:01 /sbin/init
