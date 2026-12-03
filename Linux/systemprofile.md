@@ -1,6 +1,6 @@
 # System Profile
 
-# System Specifications
+## System Specifications
 
 | Component | Specification |
 |---|---|
@@ -10,7 +10,7 @@
 | Available RAM | 6.9 GiB |
 | Operating System | Ubuntu 26.04.1 LTS |
 | Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
-| Primary Storage | To be confirmed |
+| Primary Storage | 1Tb |
 
 ## Binary Number Representation
 
@@ -30,7 +30,7 @@ Divide the number by 2 and note each remainder.
 
 Reading the remainders from bottom to top:
 
-**75₁₀ = 1001011₂**
+75₁₀ = 1001011₂
 
 ### 2. Binary 110101 to Decimal
 

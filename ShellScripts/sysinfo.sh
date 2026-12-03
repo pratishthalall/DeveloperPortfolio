@@ -29,3 +29,7 @@ echo " "
 echo "----- TOP 3 CPU PROCESSES -----"
 
 ps aux --sort=-%cpu | head -4
+echo " "
+echo "================================"
+echo "Report generated successfully."
+echo "================================"
